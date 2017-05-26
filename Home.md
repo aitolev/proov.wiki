@@ -8,8 +8,8 @@ teine proov.
 
 * g
 * j
-+ k
-- f
+* k
+* f
 # hhhhhh
 ## kkkk
 ### oooo
